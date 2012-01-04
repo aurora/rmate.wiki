@@ -18,6 +18,12 @@ addition:
 
 	ssh -R 52698:localhost:52698 user@example.com
 
+You can also specify this tunnelling setup in your ~/.ssh/config file:
+
+	Host <short_name>
+		Hostname <server_address>
+		RemoteForward 52698 localhost:52698
+
 If you are logged in on the remote system, you can now just execute
 
 	rmate.sh test.txt
